@@ -1,0 +1,51 @@
+﻿  Application.cpp
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Physics\World.h(9,17): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(18,28): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(21,126): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(21,100): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(21,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(21,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(27,110): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(27,84): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(27,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(28,100): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(28,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(29,121): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(29,90): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(29,64): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(32,32): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(33,33): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(45,93): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(45,67): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(47,30): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(48,27): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(72,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(72,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(74,44): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(80,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(80,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(82,44): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(109,26): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(127,120): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(127,95): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(127,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(127,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(129,109): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(129,94): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(129,76): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(130,86): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(130,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(130,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(137,100): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(137,83): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(137,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(137,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(139,95): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(139,77): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(140,63): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(140,45): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(146,75): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(146,57): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(148,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Rubika Physics\src\Application.cpp(148,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  Rubika Physics.vcxproj -> C:\Users\h.lesec\Desktop\Rubika Physics Sample - Start\Rubika Physics Sample\Debug\Rubika Physics.exe
